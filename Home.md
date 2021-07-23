@@ -1,3 +1,3 @@
 # Welcome to the ZembryoAnalyser wiki!
 
-![SVG](SVG.svg)
+![SVG](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/SVG.svg)
