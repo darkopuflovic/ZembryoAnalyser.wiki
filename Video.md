@@ -9,7 +9,7 @@
 The Open button displays a video selection dialog. After the video file is selected, the first frame is displayed, as well as the Slider, which can be used to select any frame from the video.
 
 ![Video](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Video.png)
-> First frame of the video
+> First frame of the video with automatically detected region
 
 Close button closes all the data related to the current video, and sets the state of the application to the initial state.
 
