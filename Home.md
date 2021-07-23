@@ -2,6 +2,8 @@
 
 On the following pages you can find information on how to use the ZembryoAnalyser application.
 
+![Application](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Application.png)
+
 [**Home**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki)
 
 [**Application**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Application)
