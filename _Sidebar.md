@@ -2,8 +2,6 @@
 
 [**Application**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Application)
 
-[**Design**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Design)
-
 [**Video**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Video)
 
 [**Data**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Data)
