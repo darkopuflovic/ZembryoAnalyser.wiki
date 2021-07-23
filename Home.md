@@ -12,4 +12,4 @@ On the following pages you can find information on how to use the ZembryoAnalyse
 [**About**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/About)
 
 
-![Application](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Application.png)
+![Application](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Application.png "Caption")
