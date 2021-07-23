@@ -4,7 +4,6 @@ On the following pages you can find information on how to use the ZembryoAnalyse
 
 [**Home**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki)&nbsp;&nbsp;&nbsp;&nbsp;
 [**Application**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Application)&nbsp;&nbsp;&nbsp;&nbsp;
-[**Design**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Design)&nbsp;&nbsp;&nbsp;&nbsp;
 [**Video**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Video)&nbsp;&nbsp;&nbsp;&nbsp;
 [**Data**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Data)&nbsp;&nbsp;&nbsp;&nbsp;
 [**Measuring**](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Measuring)&nbsp;&nbsp;&nbsp;&nbsp;
