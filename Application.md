@@ -1,10 +1,8 @@
-# Application
-
-## Application settings
+# Application settings
 
 The application settings are opened by clicking on the gear button. There are 2 sections inside settings:
 
-### Design settings
+## Design settings
 
 ![Design](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Design.png)
 
@@ -24,7 +22,7 @@ Color options button opens a dialog that contains color options for the applicat
 
 ![Colors](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ColorDialog.png)
 
-### Video loading settings
+## Video loading settings
 
 ![Design](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ApplicationSettings.png)
 
