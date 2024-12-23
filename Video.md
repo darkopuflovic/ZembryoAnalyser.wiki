@@ -13,7 +13,9 @@ The Open button displays a video selection dialog. After the video file is selec
 
 Close button closes all the data related to the current video, and sets the state of the application to the initial state.
 
-Calculate button have to be used to compute all the data needed to display information about regions. If the region is detected automatically, using Automatically detect region option, computing can start immediately after loading the video. If not, calculation can't start without choosing freehand region.
+Every Detect Region button is used to detect region according to the task on hand (region that most likely represent heart, region that should be tracked or region that represent edge of the medium).
+
+Calculate buttons have to be used to compute all the data needed to display information about regions. If the region is detected automatically, using Detect Region button, computing can start immediately after region detection. If not, calculation can't start without choosing freehand region.
 
 ![Auto](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ApplicationSettings.png)
 > Automatically detect region option
