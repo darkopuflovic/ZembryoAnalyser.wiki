@@ -27,16 +27,16 @@ Color options button opens a dialog that contains color options for the applicat
 ## Application settings
 
 ![Design](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ApplicationSettings.png)
-> Application settings
+## Application settings
 
 Application settings consist of two groups:
 - Motion Detection settings
 - Edge Detection settings
 
-> Motion Detection settings
+## Motion Detection settings
 - Skip frames in the results: This option allows skipping of n number of frames. After successfully read frame, n number of frames will be dropped from the results.
 - Skip frames in the video: Related to the previous options, but it allows frames to be skipped entirely in the video.
 
-> Edge detection settings
+## Edge detection settings
 - Distance from the edge (threshold): This setting allows user to set threshold (in pixels) that can be used to determine is the tracking object closer or further away from the edge.
 - Save distance from the edge: If checked this setting will allow data about minimal distance from the edge to be saved as well.
