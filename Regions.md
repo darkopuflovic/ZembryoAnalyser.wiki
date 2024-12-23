@@ -17,5 +17,7 @@ In addition to those 3 buttons there are 3 more:
 - Info.
 
 When the Erase button is clicked, subsequent clicks on regions, delete that region.
+
 The Edit button is used in a similar way to edit selected region. Clicking the button launches the edit mode, which allows you to first select the region that will be edited by clicking on it. After that, editing the region is done by moving the points that represent the region or the region itself to a different position.
+
 Info button can be used to determine the name of the region.
