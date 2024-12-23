@@ -24,9 +24,19 @@ Color options button opens a dialog that contains color options for the applicat
 ![Colors](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ColorDialog.png)
 > Color dialog
 
-## Video loading settings
+## Application settings
 
 ![Design](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/ApplicationSettings.png)
 > Application settings
 
-Automatically detect region allows the user to choose whether the region of interest will be marked on the video after loading or left to the user to choose his own region. More information about this option in the [Video](https://github.com/darkopuflovic/ZembryoAnalyser/wiki/Video) section.
+Application settings consist of two groups:
+- Motion Detection settings
+- Edge Detection settings
+
+> Motion Detection settings
+- Skip frames in the results: This option allows skipping of n number of frames. After successfully read frame, n number of frames will be dropped from the results.
+- Skip frames in the video: Related to the previous options, but it allows frames to be skipped entirely in the video.
+
+> Edge detection settings
+- Distance from the edge (threshold): This setting allows user to set threshold (in pixels) that can be used to determine is the tracking object closer or further away from the edge.
+- Save distance from the edge: If checked this setting will allow data about minimal distance from the edge to be saved as well.
