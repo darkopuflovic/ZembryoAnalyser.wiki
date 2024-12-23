@@ -4,7 +4,7 @@
 > Application main screen
 
 ![Button](https://raw.githubusercontent.com/darkopuflovic/ZembryoAnalyser/master/Screenshots/Buttons1.png)
-> Buttons for loading video and calculating data
+> Buttons for loading video and calculating regions and data
 
 The Open button displays a video selection dialog. After the video file is selected, the first frame is displayed, as well as the Slider, which can be used to select any frame from the video.
 
